@@ -16,10 +16,17 @@ while True:
         final = time.time()
         diferencia = final-inicio
         print(f'te demoraste {diferencia} segundos')
+        if diferencia > 60:
+            print(diferencia / 60)
         break
+
     else:
         print('Perdiste \n')
-        time.sleep(0.5)
+        time.sleep(1)
+
+
+
+    
         
 
     
